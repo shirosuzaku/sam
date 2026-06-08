@@ -139,10 +139,10 @@
       "demo" : "#"
     },
     {
-      "title": "Sample",
+      "title": "Sample2",
       "category": "Test Projects",
       "image": "./images/sample.png",
-      "description": "Sample.",
+      "description": "Sample2.",
       "github": "#",
       "demo" : "#"
     }
