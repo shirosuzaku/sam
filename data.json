@@ -1,0 +1,154 @@
+{
+  "hero": {
+    "name": "Samuel",
+    "title": "Frontend & 3D Web Developer",
+    "description": "I create interactive websites, 3D experiences, and I am learning backend development.",
+    "github": "https://github.com/shirosuzaku",
+    "contact": "https://t.me/samatttt9988"
+    
+  },
+
+  "skills": [
+    {
+      "name": "React",
+      "level": 75,
+      "icon": "fa-brands fa-react"
+    },
+
+    {
+      "name": "Three.js",
+      "level": 75,
+      "icon": "fa-solid fa-cube"
+    },
+
+    {
+      "name": "Node.js",
+      "level": 70,
+      "icon": "fa-brands fa-node-js"
+    },
+
+    {
+      "name": "JavaScript",
+      "level": 90,
+      "icon": "fa-brands fa-js"
+    },
+
+    {
+      "name": "Electron",
+      "level": 40,
+      "icon": "fa-solid fa-atom"
+    }
+  ],
+
+  "projects": [
+    {
+      "title": "3D Landing Page",
+      "category": "3D Projects",
+      "image": "./images/3dmap.png",
+      "description": "Interactive animated 3D landing page using Three.js.",
+      "github": "https://github.com/yourusername/project1",
+      "demo": "https://shirosuzaku.github.io/threejs/ThreeDMap/"
+    },
+    {
+      "title": "Custome Shader",
+      "category": "3D Projects",
+      "image": "./images/shader.png",
+      "description": "Custome made glsl shader for a shpere.",
+      "github": "https://github.com/yourusername/project1",
+      "demo": "https://portfolio-73pt.onrender.com/Three/MultiMap/index.html"
+    },
+    {
+      "title": "Flip.",
+      "category": "3D Projects",
+      "image": "./images/flip.png",
+      "description": "uses a physics engine to create animations could have alot of applications, can be used with images.",
+      "github": "https://github.com/shirosuzaku/3Js/tree/main/Projects/rapierTest",
+      "demo": "https://shirosuzaku.github.io/3Js/Projects/rapierTest/dist/"
+    },
+    {
+      "title": "AEA",
+      "category": "3D Projects",
+      "image": "./images/aea.png",
+      "description": "A website that integrates a 3d logo of the company (unfortunatly the project was droped).",
+      "github": "https://shirosuzaku.github.io/dist/",
+      "demo": "https://shirosuzaku.github.io/aea33/"
+    },
+    {
+      "title": "Style Switch",
+      "category": "3D Projects",
+      "image": "./images/twoScenes.png",
+      "description": "Two different scenes are over layed and masked to create a style switch effect.",
+      "github": "https://github.com/yourusername/project1",
+      "demo": "https://portfolio-73pt.onrender.com/Three/MultiMap/index.html"
+    },
+    {
+      "title": "Custome Hover",
+      "category": "3D Projects",
+      "image": "./images/hover.png",
+      "description": "Custome made hover effect for 3D elements.",
+      "github": "https://github.com/yourusername/project1",
+      "demo": "https://portfolio-73pt.onrender.com/Three/MultiMap/index.html"
+    },
+    {
+      "title": "3D Landing Page",
+      "category": "3D Projects",
+      "image": "./images/shrink.png",
+      "description": "Interactive animated 3D landing page using Three.js.",
+      "github": "https://github.com/yourusername/project1",
+      "demo": "https://portfolio-73pt.onrender.com/Three/MultiMap/index.html"
+    },
+    {
+      "title": "Music change with side",
+      "category": "3D Projects",
+      "image": "./images/brcube.png",
+      "description": "Display different videos and music on different sides of a cube (made for fun).",
+      "github": "#",
+      "demo": "https://shirosuzaku.github.io/threejs/BrainRotCube/"
+    },
+
+    {
+      "title": "Tikur website",
+      "category": "React Projects",
+      "image": "./images/tikur.png",
+      "description": "website project i was working on for client(they droped the project).",
+      "github": "https://github.com/yourusername/project3",
+      "demo" : "https://yourdemo.com"
+    },
+    {
+      "title": "Intership Project",
+      "category": "React Projects",
+      "image": "./images/book.png",
+      "description": "worked with a backend developer to create a full stack book review page for our intership from school.",
+      "github": "https://github.com/yourusername/project3",
+      "demo" : "https://yourdemo.com"
+    },
+    {
+      "title": "SVG Bubble Experiment",
+      "category": "Test Projects",
+      "image": "./images/bubbls2.png",
+      "description": "Liquid SVG and bubble experiments.",
+      "github": "https://github.com/yourusername/project3",
+      "demo": "https://shirosuzaku.github.io/Bubbls/"
+    },
+        {
+      "title": "Sample",
+      "category": "Test Projects",
+      "image": "./images/sample.png",
+      "description": "Sample.",
+      "github": "#",
+      "demo" : "#"
+    }
+  ],
+
+  "socials": [
+    {
+      "icon": "fa-brands fa-github",
+      "link": "https://github.com/shirosuzaku"
+    },
+
+    {
+      "icon": "fa-brands fa-telegram",
+      "link": "https://t.me/samatttt9988"
+    }
+  ]
+}
