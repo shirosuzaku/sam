@@ -130,7 +130,15 @@
       "github": "https://github.com/yourusername/project3",
       "demo": "https://shirosuzaku.github.io/Bubbls/"
     },
-        {
+    {
+      "title": "Sample",
+      "category": "Test Projects",
+      "image": "./images/sample.png",
+      "description": "Sample.",
+      "github": "#",
+      "demo" : "#"
+    },
+    {
       "title": "Sample",
       "category": "Test Projects",
       "image": "./images/sample.png",
