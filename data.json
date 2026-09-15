@@ -107,6 +107,14 @@
     },
 
     {
+      "title": "Video Site Admin Dashboard",
+      "category": "React Projects",
+      "image": "./images/dashboard.png",
+      "description": "this is a mock up with 'fake' local data and noupload of a working backend.",
+      "github": "https://dashboard-mock-neih.onrender.com/",
+      "demo" : "https://dashboard-mock-neih.onrender.com/"
+    },
+    {
       "title": "Tikur website",
       "category": "React Projects",
       "image": "./images/tikur.png",
